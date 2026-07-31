@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radix Sort Visualizer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <h1>Radix Sort Visualizer</h1>
+
+        <p>
+            Watch how Radix Sort organizes numbers digit by digit.
+        </p>
+
+    </header>
+
+
+    <!-- Controls -->
+    <section class="controls">
+
+        <input
+            type="text"
+            id="numbers"
+            placeholder="Example: 170,45,75,90,802,24,2,66">
+
+        <button id="sortBtn">
+            Start Sort
+        </button>
+
+        <button id="randomBtn">
+            Random Numbers
+        </button>
+
+        <button id="resetBtn">
+            Reset
+        </button>
+
+    </section>
+
+
+    <!-- Bars -->
+    <section>
+
+        <h2>Array Visualization</h2>
+
+        <div id="bars" class="bars"></div>
+
+    </section>
+
+
+    <!-- Buckets -->
+    <section>
+
+        <h2>Buckets (0 - 9)</h2>
+
+        <div id="buckets" class="buckets">
+
+        </div>
+
+    </section>
+
+
+    <!-- Information -->
+    <section class="info">
+
+        <h2>How Radix Sort Works</h2>
+
+        <p>
+            Radix Sort sorts numbers one digit at a time,
+            beginning with the least significant digit (ones place).
+            Numbers are placed into buckets according to the current digit,
+            then collected back together. The process repeats for tens,
+            hundreds, and higher place values until the list is sorted.
+        </p>
+
+        <h3>Time Complexity</h3>
+
+        <ul>
+
+            <li>Best: O(nk)</li>
+
+            <li>Average: O(nk)</li>
+
+            <li>Worst: O(nk)</li>
+
+        </ul>
+
+        <h3>Space Complexity</h3>
+
+        <p>O(n + k)</p>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
